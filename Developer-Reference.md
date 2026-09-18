@@ -32,7 +32,12 @@
 - `wp_user_profiles_show_status`
 - `wp_user_profiles_admin_nav_html`
 - `wp_user_profiles_admin_subnav_html`
+- `wp_user_profiles_use_modern_styles`
 - `wp_user_profiles_get_admin_area_url`
+
+## Optional modern styles
+
+The `wp_user_profiles_use_modern_styles` filter controls the site-wide modern presentation and defaults to `false`. See [Modern Profile Styles](Modern-Profile-Styles) for screenshots and the opt-in example.
 
 ## Metabox callback hooks
 

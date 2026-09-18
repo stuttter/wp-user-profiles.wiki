@@ -13,6 +13,8 @@ Existing **Profile** and **Edit User** links are routed into the new sectioned i
 
 The tabs at the top divide fields into focused sections. The Status box remains available beside the main content and provides the normal update action.
 
+The plugin uses its classic profile layout by default. Site owners can opt into the [modern profile styles](Modern-Profile-Styles), which preserve the same behavior while matching the current WordPress block-editor interface more closely.
+
 ## What changes
 
 - Core profile fields are reorganized into metaboxes.

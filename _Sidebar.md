@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
+- [Modern Profile Styles](Modern-Profile-Styles)
 - [Profile Sections](Profile-Sections)
 - [Account and Security](Account-and-Security)
 - [Permissions](Permissions)

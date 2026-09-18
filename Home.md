@@ -12,6 +12,7 @@ WP User Profiles replaces WordPress's long user-edit form with a sectioned, meta
 ## Documentation
 
 - [Getting Started](Getting-Started)
+- [Modern Profile Styles](Modern-Profile-Styles)
 - [Profile Sections](Profile-Sections)
 - [Account and Security](Account-and-Security)
 - [Permissions](Permissions)
